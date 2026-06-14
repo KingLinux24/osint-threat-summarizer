@@ -1,0 +1,16 @@
+feeds:
+  - name: "CISA Alerts"
+    type: "rss"
+    url: "https://www.cisa.gov/uscert/ncas/alerts.xml"
+
+  - name: "CISA Current Activity"
+    type: "rss"
+    url: "https://www.cisa.gov/uscert/ncas/current-activity.xml"
+
+  - name: "NVD CVE Feed (recent)"
+    type: "rss"
+    url: "https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml"
+
+  - name: "SANS Internet Storm Center"
+    type: "rss"
+    url: "https://isc.sans.edu/rssfeed.xml"
