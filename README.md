@@ -400,7 +400,8 @@ IOCs:
 
 ### Swagger UI — GET /brief endpoint
 
-![Swagger UI showing OSINT Threat Summarizer API with GET /brief endpoint](screenshots/api_swagger.png)
+<img width="1865" height="733" alt="Screenshot 2026-06-14 190914" src="https://github.com/user-attachments/assets/e91968fc-38a0-49c9-afb4-c1786282ef27" />
+
 
 *FastAPI auto-generated interactive documentation at `http://127.0.0.1:8000/docs`. The `/brief` endpoint requires no parameters and returns the full daily brief.*
 
@@ -408,7 +409,8 @@ IOCs:
 
 ### Live API Response — Real OSINT Data (June 14, 2026)
 
-![API response showing 200 OK with real clustered threat intelligence data](screenshots/api_response.png)
+<img width="1811" height="684" alt="Screenshot 2026-06-14 190930" src="https://github.com/user-attachments/assets/d39d50a2-9eeb-46cb-9a9b-9c479e821e23" />
+
 
 *The API returned a `200 OK` response with `10 total_items` grouped into `2 clusters`. Real headlines from SANS ISC include the Microsoft June 2026 Patch Tuesday report and the TeamPCP Supply Chain Campaign advisory. Response served by uvicorn at `Sun, 14 Jun 2026 13:36:01 GMT`.*
 
